@@ -808,8 +808,36 @@
     gap: 15px;
   }
 
-  .feature-grid { grid-template-columns: 1fr; gap: 13px; }
-  .feature-card { min-height: 230px; }
+  /* UPDATED: HOME PAGE FEATURES - TWO COLUMNS ON MOBILE */
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .feature-card {
+    min-height: 250px;
+    padding: 16px;
+  }
+
+  .feature-card h3 {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .feature-card p {
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+  .feature-card > a {
+    right: 14px;
+    bottom: 14px;
+  }
+
+  .feature-number {
+    top: 20px;
+    right: 16px;
+  }
 
   .quote-section { grid-template-columns: 1fr; }
   .quote-image { min-height: 250px; }
@@ -818,7 +846,30 @@
   .quote-content h2 { font-size: 42px; }
 
   .process-heading { margin-bottom: 35px; }
-  .process-grid { grid-template-columns: 1fr; gap: 12px; }
+  .process-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.process-card {
+  min-height: 190px;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.process-top {
+  margin-bottom: 24px;
+}
+
+.process-card h3 {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.process-card p {
+  font-size: 10px;
+  line-height: 1.6;
+}
 
   .process-card { padding: 23px; }
   .process-top { margin-bottom: 25px; }
@@ -841,8 +892,6 @@
     transition-duration: 0.01ms !important;
   }
 }
-
-
 
 /* ==========================================
    NELVIORA AI - AUTHENTICATION PAGES
@@ -1160,7 +1209,6 @@
   }
 }
 
-
 /* ========================================
    NELVIORA AI - REGISTRATION PAGE
 ======================================== */
@@ -1247,7 +1295,6 @@
     margin-bottom: 20px;
   }
 }
-
 
 /* =========================================
    NELVIORA AI - FARMER DASHBOARD
@@ -2391,5 +2438,32 @@
 
   .section-heading {
     align-items: flex-start;
+  }
+
+  .process-grid {
+  grid-template-columns: 1fr;
+}
+
+.process-card {
+  min-height: auto;
+}
+
+  /* SMALL MOBILE - HOME PAGE FEATURE GRID */
+  .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .feature-card {
+    min-height: 245px;
+    padding: 12px;
+  }
+
+  .feature-card h3 {
+    font-size: 13px;
+  }
+
+  .feature-card p {
+    font-size: 10px;
   }
 }
