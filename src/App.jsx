@@ -6,6 +6,8 @@ import Register from "./pages/auth/Register";
 import FarmerDashboard from "./pages/farmer/FarmerDashboard";
 import AdminDashboard from "./pages/admin/AdminDashboard";
 
+import FarmManagement from "./pages/farmer/FarmManagement";
+
 function App() {
   return (
     <BrowserRouter>
@@ -15,6 +17,7 @@ function App() {
         <Route path="/register" element={<Register />} />
         <Route path="/farmer/dashboard" element={<FarmerDashboard />} />
         <Route path="/admin/dashboard" element={<AdminDashboard />} />
+        <Route path="/farmer/farm" element={<FarmManagement />} /> 
       </Routes>
     </BrowserRouter>
   );
