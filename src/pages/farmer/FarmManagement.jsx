@@ -1,5 +1,6 @@
 
 import { useState } from "react";
+import { useFarm } from "../../context/FarmContext";
 import {
   Sprout,
   MapPin,
@@ -34,7 +35,7 @@ const initialFieldForm = {
 };
 
 function FarmManagement() {
-  const [farms, setFarms] = useState([]);
+  const { farms, setFarms } = useFarm(); 
   const [selectedFarmId, setSelectedFarmId] = useState(null);
 
   const [showFarmForm, setShowFarmForm] = useState(false);
